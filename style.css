@@ -1,0 +1,345 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap");
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+
+background-color: #0f0f1a;
+font-family: "Poppins", sans-serif;
+
+}
+
+
+/* Header */
+
+header {
+
+background-color: #1f1f2e;
+
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+padding: 1rem 2rem;
+
+}
+
+h1 {
+
+color: white;
+
+}
+
+
+/* Search Box */
+
+.search {
+
+background-color: transparent;
+
+border: 2px solid #aaa;
+
+border-radius: 50px;
+
+color: white;
+
+font-size: 1rem;
+
+padding: 0.5rem 1rem;
+
+}
+
+.search::placeholder {
+
+color: #ccc;
+
+}
+
+.search:focus {
+
+outline: none;
+
+background-color: #000;
+
+}
+
+
+/* Movie Container */
+
+#content {
+
+display: flex;
+
+flex-wrap: wrap;
+
+justify-content: center;
+
+padding: 1rem;
+
+}
+
+
+/* Movie Card */
+
+.movie {
+
+background-color: #2b2b45;
+
+border-radius: 8px;
+
+box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+
+margin: 1rem;
+
+width: 250px;
+
+overflow: hidden;
+
+cursor: pointer;
+
+transition: 0.3s;
+
+}
+
+.movie:hover {
+
+transform: scale(1.05);
+
+}
+
+.movie img {
+
+width: 100%;
+
+}
+
+
+/* Movie Info */
+
+.movie-info {
+
+color: white;
+
+padding: 0.5rem;
+
+display: flex;
+
+justify-content: space-between;
+
+align-items: center;
+
+}
+
+.movie-info span {
+
+background-color: #111;
+
+padding: 4px 8px;
+
+border-radius: 5px;
+
+font-weight: bold;
+
+}
+
+
+/* Rating Colors */
+
+.green {
+
+color: lightgreen;
+
+}
+
+.orange {
+
+color: orange;
+
+}
+
+.red {
+
+color: red;
+
+}
+
+
+/* Overview */
+
+.overview {
+
+background-color: white;
+
+padding: 1rem;
+
+position: absolute;
+
+bottom: 0;
+
+left: 0;
+
+right: 0;
+
+max-height: 100%;
+
+overflow: auto;
+
+transform: translateY(101%);
+
+transition: transform 0.3s ease-in;
+
+}
+
+.movie:hover .overview {
+
+transform: translateY(0);
+
+}
+
+
+/* ===== Popup Modal ===== */
+
+.popup {
+
+display: none;
+
+position: fixed;
+
+top: 0;
+left: 0;
+
+width: 100%;
+height: 100%;
+
+background-color: rgba(0,0,0,0.8);
+
+justify-content: center;
+
+align-items: center;
+
+z-index: 1000;
+
+}
+
+
+/* Popup Box */
+
+.popup-content {
+
+background-color: #1f1f2e;
+
+color: white;
+
+padding: 2rem;
+
+border-radius: 12px;
+
+text-align: center;
+
+width: 320px;
+
+box-shadow: 0 0 20px rgba(0,0,0,0.7);
+
+animation: popupFade 0.3s ease;
+
+}
+
+
+/* Animation */
+
+@keyframes popupFade {
+
+from {
+
+transform: scale(0.7);
+opacity: 0;
+
+}
+
+to {
+
+transform: scale(1);
+opacity: 1;
+
+}
+
+}
+
+
+/* Buttons */
+
+.popup-buttons {
+
+margin-top: 1.5rem;
+
+display: flex;
+
+justify-content: space-around;
+
+}
+
+
+/* Book Button */
+
+#book-btn {
+
+background-color: #28a745;
+
+color: white;
+
+border: none;
+
+padding: 10px 18px;
+
+border-radius: 6px;
+
+cursor: pointer;
+
+font-size: 14px;
+
+transition: 0.3s;
+
+}
+
+#book-btn:hover {
+
+background-color: #218838;
+
+transform: scale(1.05);
+
+}
+
+
+/* Cancel Button */
+
+#cancel-btn {
+
+background-color: #dc3545;
+
+color: white;
+
+border: none;
+
+padding: 10px 18px;
+
+border-radius: 6px;
+
+cursor: pointer;
+
+font-size: 14px;
+
+transition: 0.3s;
+
+}
+
+#cancel-btn:hover {
+
+background-color: #c82333;
+
+transform: scale(1.05);
+
+}
